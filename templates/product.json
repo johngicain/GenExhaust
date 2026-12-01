@@ -52,7 +52,7 @@
         "custom_liquid_HdBKUQ": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "{% if product.metafields.custom.product_instructions != blank %}\n  <a href=\"{{ product.metafields.custom.product_instructions | file_url }}\" class=\"button\" target=\"_blank\" rel=\"noopener\">\n    Product Instructions\n  </a>\n{% endif %}"
+            "custom_liquid": "{% if product.metafields.custom.product_instructions != blank %}\n  <a href=\"{{ product.metafields.custom.product_instructions | file_url }}\" class=\"button\" target=\"_blank\" rel=\"noopener\">\n    Instructions\n  </a>\n{% endif %}"
           }
         },
         "share": {

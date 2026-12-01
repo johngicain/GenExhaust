@@ -412,6 +412,10 @@
         "mobile_content_alignment": "center",
         "show_text_below": false
       }
+    },
+    "1796151974ae4741ec": {
+      "type": "_blocks",
+      "settings": {}
     }
   },
   "order": [
@@ -423,6 +427,7 @@
     "image_banner_mtd3TT",
     "testimonials_4YtzJj",
     "collapsible_content_7dkKhN",
-    "image_banner_4KXkaG"
+    "image_banner_4KXkaG",
+    "1796151974ae4741ec"
   ]
 }

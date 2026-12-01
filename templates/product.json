@@ -45,15 +45,15 @@
             "show_gift_card_recipient": true
           }
         },
+        "custom_liquid_q46VBG": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% assign instruction_sheet = product.metafields.custom.instruction_sheets.value %}{% if instruction_sheet != blank %}<a class=\"button button--secondary\" href=\"{{ instruction_sheet.url | escape }}\" target=\"_blank\" rel=\"noopener\">View installation instructions</a>{% endif %}"
+          }
+        },
         "description": {
           "type": "description",
           "settings": {}
-        },
-        "custom_liquid_HdBKUQ": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "{% if product.metafields.custom.product_instructions != blank %}\n  <a href=\"{{ product.metafields.custom.product_instructions | file_url }}\" class=\"button\" target=\"_blank\" rel=\"noopener\">\n    Instructions\n  </a>\n{% endif %}"
-          }
         },
         "share": {
           "type": "share",
@@ -69,8 +69,8 @@
         "variant_picker",
         "quantity_selector",
         "buy_buttons",
+        "custom_liquid_q46VBG",
         "description",
-        "custom_liquid_HdBKUQ",
         "share"
       ],
       "settings": {
